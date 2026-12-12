@@ -1,0 +1,4 @@
+# Everything needed to run the test suite.
+-r requirements.txt
+httpx2==2.18.1  # HTTP client used by fastapi.testclient
+pytest==9.2.0
